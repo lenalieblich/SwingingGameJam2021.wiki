@@ -7,6 +7,13 @@ Unity Version 2019.4.18f1
 Menüsteuerung: Maus 
 In-Game Steuerung: wasd + Pfeiltasten
 
+## Spiellogik
+Highscore:
+Wieviel Sauerstoff ist übrig?
+Wieviel Distanz wurde zurück gelegt?
+Welche Items wurden eingesammelt? (Punkte von Items sind Variabel)
+Wurde das Raumschiff erreicht? 
+
 
 ## Team
 * Vivien: 2D und 3D Art
