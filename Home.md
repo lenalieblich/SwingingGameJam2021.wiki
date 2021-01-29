@@ -7,6 +7,14 @@ Welcome to the SwingingGameJam2021 wiki!
 * Menüsteuerung: Maus 
 * In-Game Steuerung: WASD + Pfeiltasten
 
+## Sounds
+* Fliegen
+* Item finden
+* Sauerstoff aufnehmen
+* Raumschiff finden
+* Atmosphäre
+* außer Atem
+
 
 ## Team
 * Vivien: 2D und 3D Art
