@@ -1,5 +1,13 @@
 Welcome to the SwingingGameJam2021 wiki!
 
+## Basics
+2D Game
+Tilemap für den Hintergrund
+Unity Version 2019.4.18f1
+Menüsteuerung: Maus 
+In-Game Steuerung: wasd + Pfeiltasten
+
+
 ## Team
 * Vivien: 2D und 3D Art
 * Jacky: 2D & Concept Art
