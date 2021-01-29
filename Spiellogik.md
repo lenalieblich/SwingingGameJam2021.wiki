@@ -16,8 +16,8 @@
   * Punkte++
 
 # Interaktionen
-* schwarzes Loch
-
+* Schwarzes Loch
+* Raumschiff betreten
 
 # Highscore / Punktesystem
 * Wieviel Sauerstoff ist übrig
