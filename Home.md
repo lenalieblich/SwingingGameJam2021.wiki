@@ -14,7 +14,7 @@ Welcome to the SwingingGameJam2021 wiki!
 * Raumschiff finden
 * Atmosphäre
 * außer Atem
-* AI voice
+* AI voice -> https://www.youtube.com/watch?v=W1Gl8G6PPnU
 
 
 ## Team
