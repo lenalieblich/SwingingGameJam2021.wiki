@@ -8,6 +8,15 @@
 ** Distanz
 
 # Items
+* Boosts
+** Geschwindigkeit
+** Durchfliegen von Objekten
+** Unbesiegbarkeit
+* Alien Fossilien
+** Punkte++
+
+# Interaktionen
+* schwarzes Loch
 
 
 # Highscore / Punktesystem
