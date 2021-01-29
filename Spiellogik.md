@@ -9,11 +9,11 @@
 
 # Items
 * Boosts
-* * Geschwindigkeit
-> * Durchfliegen von Objekten
-> * Unbesiegbarkeit
+  * Geschwindigkeit
+  * Durchfliegen von Objekten
+  * Unbesiegbarkeit
 * Alien Fossilien
-> * Punkte++
+  * Punkte++
 
 # Interaktionen
 * schwarzes Loch
