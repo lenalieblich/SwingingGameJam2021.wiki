@@ -9,7 +9,7 @@
 
 # Items
 * Boosts
-** Geschwindigkeit
+* * Geschwindigkeit
 > * Durchfliegen von Objekten
 > * Unbesiegbarkeit
 * Alien Fossilien
