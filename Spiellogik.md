@@ -18,6 +18,7 @@
 # Interaktionen
 * Schwarzes Loch
 * Raumschiff betreten
+* harter Aufprall
 
 # Highscore / Punktesystem
 * Wieviel Sauerstoff ist übrig
