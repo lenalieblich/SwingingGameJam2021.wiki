@@ -11,4 +11,5 @@ Welcome to the SwingingGameJam2021 wiki!
 * Florian: Game Design und Programmierung ( Gibt evtl. mal seinen Senf dazu )
 
 ## Links
+Miro: https://miro.com/welcomeonboard/7wnARg7oSw1BoiND6jhYE6BVBgdwfzoSlSYtHBVzMkA6wumC4w92ZtcNdl7t0mQy
 Trello: https://trello.com/b/P2i92lLI/swinging-game-jam
