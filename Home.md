@@ -1,18 +1,18 @@
 Welcome to the SwingingGameJam2021 wiki!
 
 ## Basics
-2D Game
-Tilemap für den Hintergrund
-Unity Version 2019.4.18f1
-Menüsteuerung: Maus 
-In-Game Steuerung: wasd + Pfeiltasten
+* 2D Game
+* Tilemap für den Hintergrund
+* Unity Version 2019.4.18f1
+* Menüsteuerung: Maus 
+* In-Game Steuerung: wasd + Pfeiltasten
 
 ## Spiellogik
-Highscore:
-Wieviel Sauerstoff ist übrig?
-Wieviel Distanz wurde zurück gelegt?
-Welche Items wurden eingesammelt? (Punkte von Items sind Variabel)
-Wurde das Raumschiff erreicht? 
+* Highscore:
+* Wieviel Sauerstoff ist übrig?
+* Wieviel Distanz wurde zurück gelegt?
+* Welche Items wurden eingesammelt? (Punkte von Items sind Variabel)
+* Wurde das Raumschiff erreicht? 
 
 
 ## Team
