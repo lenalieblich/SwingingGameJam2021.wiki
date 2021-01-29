@@ -3,9 +3,9 @@
 * Display - Battery-like?
 * Flaschen füllen auf - 15%?
 * Sauerstoff wird weniger
-** Zeit
-** Geschwindigkeit/Schub
-** Distanz
+  * Zeit
+  * Geschwindigkeit/Schub
+  * Distanz
 
 # Items
 * Boosts
