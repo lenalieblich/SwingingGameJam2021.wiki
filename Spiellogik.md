@@ -7,6 +7,9 @@
 ** Geschwindigkeit/Schub
 ** Distanz
 
+# Items
+
+
 # Highscore / Punktesystem
 * Wieviel Sauerstoff ist übrig
 * Wieviel Distanz wurde zurück gelegt?
