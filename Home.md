@@ -21,3 +21,4 @@ Welcome to the SwingingGameJam2021 wiki!
 * Miro: https://miro.com/welcomeonboard/7wnARg7oSw1BoiND6jhYE6BVBgdwfzoSlSYtHBVzMkA6wumC4w92ZtcNdl7t0mQy
 * Trello: https://trello.com/b/P2i92lLI/swinging-game-jam
 * Pinterest: https://pin.it/6EpFQr8
+* Figma: https://www.figma.com/file/MSSMk81qqrOKzO5ga9rMrP/no2panic?node-id=0%3A1
