@@ -24,7 +24,7 @@
 * Wieviel Sauerstoff ist übrig
 * Wieviel Distanz wurde zurück gelegt?
 * Welche Items wurden eingesammelt? (Punkte von Items sind Variabel)
-* Wurde das Raumschiff erreicht?
+* Wurde das Raumschiff erreicht? +1000
 
 
 # Menü
