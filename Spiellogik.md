@@ -21,9 +21,13 @@
 * harter Aufprall
 
 # Highscore / Punktesystem
-* Wieviel Sauerstoff ist übrig
+* Wieviel Sauerstoff ist übrig?
+  * `O2 * 100`
 * Wieviel Distanz wurde zurück gelegt?
 * Welche Items wurden eingesammelt? (Punkte von Items sind Variabel)
+  * Alien Fossil + 250
+  * Tesla + 300
+  * Neuer Mikroorganismus +150
 * Wurde das Raumschiff erreicht? +1000
 
 
