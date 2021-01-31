@@ -9,9 +9,9 @@
 
 
 ## zuordnung:
-* oxygen-flasche-pickup: 365071__sniperous__steam.wav
-* dying: 52277__rettalo__choking.wav
-* crash: 422438__behansean__metallic-crash.wav
+* oxygen-flasche-pickup: oxygen.wav
+* dying: choking.wav
+* crash: crash.wav
 
 
 
