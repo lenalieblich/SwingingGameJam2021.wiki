@@ -14,6 +14,7 @@
 * dying: choking.wav
 * crash: crash.wav
 * boost-pickup: item.wav
+* thrust:
 
 ### AI
 * start: emergencyExit.wav
