@@ -13,6 +13,7 @@
 * oxygen-flasche-pickup: oxygen.wav
 * dying: choking.wav
 * crash: crash.wav
+* boost-pickup: item.wav
 
 ### AI
 * start: emergencyExit.wav
