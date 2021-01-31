@@ -9,9 +9,20 @@
 
 
 ## zuordnung:
+### effects
 * oxygen-flasche-pickup: oxygen.wav
 * dying: choking.wav
 * crash: crash.wav
 
-
+### AI
+* start: emergencyExit.wav
+* after 30s?: startexcercising
+* power-mushroom-pickup: teatime.wav
+* asteroid-crash (after crash-sound): bloodyastroids.wav
+* after death?: computersBetterThanHumans.wav
+* quallen-pickup: ohWhatWasThatwav.wav
+* towel-pickup: notWantToKeepItem.wav
+* tesla-pickup: anInterestingItem.wav
+* sonden-pickup: letsNot.wav
+* oxygen<5: youSoundOutOfBreath.wav
 
